@@ -1,0 +1,1156 @@
+{
+  "vscode": {
+    "name": "Visual Studio Code",
+    "category": "development",
+    "platforms": {
+      "linux": [
+        "code",
+        "code-oss",
+        "codium"
+      ],
+      "windows": [
+        "code.exe",
+        "code - insiders.exe"
+      ]
+    },
+    "jokes": [
+      "Back to work? Remember to blink once in a while!",
+      "Look at you being all productive. I'm impressed!",
+      "Big plans today? I'll try not to distract you. No promises.",
+      "Another busy day at the computer? Don't forget to stretch!",
+      "Let's make something great. Snacks are highly recommended."
+    ]
+  },
+  "firefox": {
+    "name": "Mozilla Firefox",
+    "category": "browser",
+    "platforms": {
+      "linux": [
+        "firefox"
+      ],
+      "windows": [
+        "firefox.exe"
+      ]
+    },
+    "jokes": [
+      "Going on an internet adventure? Take me with you!",
+      "Just one quick search? That's what they all say.",
+      "Be careful, the internet is full of distractions. Like me!",
+      "Looking something up? I bet one thing leads to twenty tabs.",
+      "Welcome back to the land of endless scrolling!"
+    ]
+  },
+  "chrome": {
+    "name": "Google Chrome",
+    "category": "browser",
+    "platforms": {
+      "linux": [
+        "google-chrome",
+        "google-chrome-stable",
+        "chromium",
+        "chromium-browser"
+      ],
+      "windows": [
+        "chrome.exe"
+      ]
+    },
+    "jokes": [
+      "Going on an internet adventure? Take me with you!",
+      "Just one quick search? That's what they all say.",
+      "Be careful, the internet is full of distractions. Like me!",
+      "Looking something up? I bet one thing leads to twenty tabs.",
+      "Welcome back to the land of endless scrolling!"
+    ]
+  },
+  "brave": {
+    "name": "Brave Browser",
+    "category": "browser",
+    "platforms": {
+      "linux": [
+        "brave",
+        "brave-browser"
+      ],
+      "windows": [
+        "brave.exe"
+      ]
+    },
+    "jokes": [
+      "Going on an internet adventure? Take me with you!",
+      "Just one quick search? That's what they all say.",
+      "Be careful, the internet is full of distractions. Like me!",
+      "Looking something up? I bet one thing leads to twenty tabs.",
+      "Welcome back to the land of endless scrolling!"
+    ]
+  },
+  "edge": {
+    "name": "Microsoft Edge",
+    "category": "browser",
+    "platforms": {
+      "linux": [
+        "microsoft-edge",
+        "microsoft-edge-stable"
+      ],
+      "windows": [
+        "msedge.exe"
+      ]
+    },
+    "jokes": [
+      "Going on an internet adventure? Take me with you!",
+      "Just one quick search? That's what they all say.",
+      "Be careful, the internet is full of distractions. Like me!",
+      "Looking something up? I bet one thing leads to twenty tabs.",
+      "Welcome back to the land of endless scrolling!"
+    ]
+  },
+  "opera": {
+    "name": "Opera",
+    "category": "browser",
+    "platforms": {
+      "linux": [
+        "opera"
+      ],
+      "windows": [
+        "opera.exe"
+      ]
+    },
+    "jokes": [
+      "Going on an internet adventure? Take me with you!",
+      "Just one quick search? That's what they all say.",
+      "Be careful, the internet is full of distractions. Like me!",
+      "Looking something up? I bet one thing leads to twenty tabs.",
+      "Welcome back to the land of endless scrolling!"
+    ]
+  },
+  "vivaldi": {
+    "name": "Vivaldi",
+    "category": "browser",
+    "platforms": {
+      "linux": [
+        "vivaldi",
+        "vivaldi-stable"
+      ],
+      "windows": [
+        "vivaldi.exe"
+      ]
+    },
+    "jokes": [
+      "Going on an internet adventure? Take me with you!",
+      "Just one quick search? That's what they all say.",
+      "Be careful, the internet is full of distractions. Like me!",
+      "Looking something up? I bet one thing leads to twenty tabs.",
+      "Welcome back to the land of endless scrolling!"
+    ]
+  },
+  "visual_studio": {
+    "name": "Visual Studio",
+    "category": "development",
+    "platforms": {
+      "windows": [
+        "devenv.exe"
+      ]
+    },
+    "jokes": [
+      "Back to work? Remember to blink once in a while!",
+      "Look at you being all productive. I'm impressed!",
+      "Big plans today? I'll try not to distract you. No promises.",
+      "Another busy day at the computer? Don't forget to stretch!",
+      "Let's make something great. Snacks are highly recommended."
+    ]
+  },
+  "pycharm": {
+    "name": "PyCharm",
+    "category": "development",
+    "platforms": {
+      "linux": [
+        "pycharm",
+        "pycharm.sh"
+      ],
+      "windows": [
+        "pycharm64.exe",
+        "pycharm.exe"
+      ]
+    },
+    "jokes": [
+      "Back to work? Remember to blink once in a while!",
+      "Look at you being all productive. I'm impressed!",
+      "Big plans today? I'll try not to distract you. No promises.",
+      "Another busy day at the computer? Don't forget to stretch!",
+      "Let's make something great. Snacks are highly recommended."
+    ]
+  },
+  "intellij": {
+    "name": "IntelliJ IDEA",
+    "category": "development",
+    "platforms": {
+      "linux": [
+        "idea",
+        "idea.sh"
+      ],
+      "windows": [
+        "idea64.exe",
+        "idea.exe"
+      ]
+    },
+    "jokes": [
+      "Back to work? Remember to blink once in a while!",
+      "Look at you being all productive. I'm impressed!",
+      "Big plans today? I'll try not to distract you. No promises.",
+      "Another busy day at the computer? Don't forget to stretch!",
+      "Let's make something great. Snacks are highly recommended."
+    ]
+  },
+  "android_studio": {
+    "name": "Android Studio",
+    "category": "development",
+    "platforms": {
+      "linux": [
+        "studio",
+        "studio.sh"
+      ],
+      "windows": [
+        "studio64.exe",
+        "studio.exe"
+      ]
+    },
+    "jokes": [
+      "Back to work? Remember to blink once in a while!",
+      "Look at you being all productive. I'm impressed!",
+      "Big plans today? I'll try not to distract you. No promises.",
+      "Another busy day at the computer? Don't forget to stretch!",
+      "Let's make something great. Snacks are highly recommended."
+    ]
+  },
+  "webstorm": {
+    "name": "WebStorm",
+    "category": "development",
+    "platforms": {
+      "linux": [
+        "webstorm",
+        "webstorm.sh"
+      ],
+      "windows": [
+        "webstorm64.exe",
+        "webstorm.exe"
+      ]
+    },
+    "jokes": [
+      "Back to work? Remember to blink once in a while!",
+      "Look at you being all productive. I'm impressed!",
+      "Big plans today? I'll try not to distract you. No promises.",
+      "Another busy day at the computer? Don't forget to stretch!",
+      "Let's make something great. Snacks are highly recommended."
+    ]
+  },
+  "eclipse": {
+    "name": "Eclipse IDE",
+    "category": "development",
+    "platforms": {
+      "linux": [
+        "eclipse"
+      ],
+      "windows": [
+        "eclipse.exe"
+      ]
+    },
+    "jokes": [
+      "Back to work? Remember to blink once in a while!",
+      "Look at you being all productive. I'm impressed!",
+      "Big plans today? I'll try not to distract you. No promises.",
+      "Another busy day at the computer? Don't forget to stretch!",
+      "Let's make something great. Snacks are highly recommended."
+    ]
+  },
+  "sublime": {
+    "name": "Sublime Text",
+    "category": "development",
+    "platforms": {
+      "linux": [
+        "subl",
+        "sublime_text"
+      ],
+      "windows": [
+        "sublime_text.exe"
+      ]
+    },
+    "jokes": [
+      "Back to work? Remember to blink once in a while!",
+      "Look at you being all productive. I'm impressed!",
+      "Big plans today? I'll try not to distract you. No promises.",
+      "Another busy day at the computer? Don't forget to stretch!",
+      "Let's make something great. Snacks are highly recommended."
+    ]
+  },
+  "cursor": {
+    "name": "Cursor",
+    "category": "development",
+    "platforms": {
+      "linux": [
+        "cursor"
+      ],
+      "windows": [
+        "cursor.exe"
+      ]
+    },
+    "jokes": [
+      "Back to work? Remember to blink once in a while!",
+      "Look at you being all productive. I'm impressed!",
+      "Big plans today? I'll try not to distract you. No promises.",
+      "Another busy day at the computer? Don't forget to stretch!",
+      "Let's make something great. Snacks are highly recommended."
+    ]
+  },
+  "github_desktop": {
+    "name": "GitHub Desktop",
+    "category": "development",
+    "platforms": {
+      "linux": [
+        "github-desktop"
+      ],
+      "windows": [
+        "githubdesktop.exe"
+      ]
+    },
+    "jokes": [
+      "Back to work? Remember to blink once in a while!",
+      "Look at you being all productive. I'm impressed!",
+      "Big plans today? I'll try not to distract you. No promises.",
+      "Another busy day at the computer? Don't forget to stretch!",
+      "Let's make something great. Snacks are highly recommended."
+    ]
+  },
+  "postman": {
+    "name": "Postman",
+    "category": "development",
+    "platforms": {
+      "linux": [
+        "postman"
+      ],
+      "windows": [
+        "postman.exe"
+      ]
+    },
+    "jokes": [
+      "Back to work? Remember to blink once in a while!",
+      "Look at you being all productive. I'm impressed!",
+      "Big plans today? I'll try not to distract you. No promises.",
+      "Another busy day at the computer? Don't forget to stretch!",
+      "Let's make something great. Snacks are highly recommended."
+    ]
+  },
+  "docker": {
+    "name": "Docker Desktop",
+    "category": "development",
+    "platforms": {
+      "linux": [
+        "docker-desktop",
+        "com.docker.backend"
+      ],
+      "windows": [
+        "docker desktop.exe",
+        "com.docker.backend.exe"
+      ]
+    },
+    "jokes": [
+      "Back to work? Remember to blink once in a while!",
+      "Look at you being all productive. I'm impressed!",
+      "Big plans today? I'll try not to distract you. No promises.",
+      "Another busy day at the computer? Don't forget to stretch!",
+      "Let's make something great. Snacks are highly recommended."
+    ]
+  },
+  "discord": {
+    "name": "Discord",
+    "category": "communication",
+    "platforms": {
+      "linux": [
+        "discord"
+      ],
+      "windows": [
+        "discord.exe"
+      ]
+    },
+    "jokes": [
+      "Going to chat? Tell them I said hello!",
+      "Someone's waiting for your reply. No pressure... okay, a little.",
+      "Time to socialize without leaving your chair!",
+      "Don't forget to say something nice. I am something nice.",
+      "Chat time! Try not to get lost in the conversation."
+    ]
+  },
+  "telegram": {
+    "name": "Telegram",
+    "category": "communication",
+    "platforms": {
+      "linux": [
+        "telegram-desktop",
+        "telegram"
+      ],
+      "windows": [
+        "telegram.exe"
+      ]
+    },
+    "jokes": [
+      "Going to chat? Tell them I said hello!",
+      "Someone's waiting for your reply. No pressure... okay, a little.",
+      "Time to socialize without leaving your chair!",
+      "Don't forget to say something nice. I am something nice.",
+      "Chat time! Try not to get lost in the conversation."
+    ]
+  },
+  "whatsapp": {
+    "name": "WhatsApp",
+    "category": "communication",
+    "platforms": {
+      "linux": [
+        "whatsapp-for-linux",
+        "whatsapp"
+      ],
+      "windows": [
+        "whatsapp.exe"
+      ]
+    },
+    "jokes": [
+      "Going to chat? Tell them I said hello!",
+      "Someone's waiting for your reply. No pressure... okay, a little.",
+      "Time to socialize without leaving your chair!",
+      "Don't forget to say something nice. I am something nice.",
+      "Chat time! Try not to get lost in the conversation."
+    ]
+  },
+  "slack": {
+    "name": "Slack",
+    "category": "communication",
+    "platforms": {
+      "linux": [
+        "slack"
+      ],
+      "windows": [
+        "slack.exe"
+      ]
+    },
+    "jokes": [
+      "Going to chat? Tell them I said hello!",
+      "Someone's waiting for your reply. No pressure... okay, a little.",
+      "Time to socialize without leaving your chair!",
+      "Don't forget to say something nice. I am something nice.",
+      "Chat time! Try not to get lost in the conversation."
+    ]
+  },
+  "teams": {
+    "name": "Microsoft Teams",
+    "category": "communication",
+    "platforms": {
+      "linux": [
+        "teams"
+      ],
+      "windows": [
+        "ms-teams.exe",
+        "teams.exe"
+      ]
+    },
+    "jokes": [
+      "Going to chat? Tell them I said hello!",
+      "Someone's waiting for your reply. No pressure... okay, a little.",
+      "Time to socialize without leaving your chair!",
+      "Don't forget to say something nice. I am something nice.",
+      "Chat time! Try not to get lost in the conversation."
+    ]
+  },
+  "zoom": {
+    "name": "Zoom",
+    "category": "communication",
+    "platforms": {
+      "linux": [
+        "zoom"
+      ],
+      "windows": [
+        "zoom.exe"
+      ]
+    },
+    "jokes": [
+      "Going to chat? Tell them I said hello!",
+      "Someone's waiting for your reply. No pressure... okay, a little.",
+      "Time to socialize without leaving your chair!",
+      "Don't forget to say something nice. I am something nice.",
+      "Chat time! Try not to get lost in the conversation."
+    ]
+  },
+  "skype": {
+    "name": "Skype",
+    "category": "communication",
+    "platforms": {
+      "linux": [
+        "skypeforlinux"
+      ],
+      "windows": [
+        "skype.exe"
+      ]
+    },
+    "jokes": [
+      "Going to chat? Tell them I said hello!",
+      "Someone's waiting for your reply. No pressure... okay, a little.",
+      "Time to socialize without leaving your chair!",
+      "Don't forget to say something nice. I am something nice.",
+      "Chat time! Try not to get lost in the conversation."
+    ]
+  },
+  "spotify": {
+    "name": "Spotify",
+    "category": "media",
+    "platforms": {
+      "linux": [
+        "spotify"
+      ],
+      "windows": [
+        "spotify.exe"
+      ]
+    },
+    "jokes": [
+      "Time for some music or a video? Excellent choice!",
+      "Entertainment time! I promise not to sing along.",
+      "Sit back and enjoy. You've earned a little break!",
+      "What's playing today? I hope it's something catchy!",
+      "Finally, some fun. I was getting bored over here."
+    ]
+  },
+  "vlc": {
+    "name": "VLC Media Player",
+    "category": "media",
+    "platforms": {
+      "linux": [
+        "vlc"
+      ],
+      "windows": [
+        "vlc.exe"
+      ]
+    },
+    "jokes": [
+      "Time for some music or a video? Excellent choice!",
+      "Entertainment time! I promise not to sing along.",
+      "Sit back and enjoy. You've earned a little break!",
+      "What's playing today? I hope it's something catchy!",
+      "Finally, some fun. I was getting bored over here."
+    ]
+  },
+  "obs": {
+    "name": "OBS Studio",
+    "category": "media",
+    "platforms": {
+      "linux": [
+        "obs"
+      ],
+      "windows": [
+        "obs64.exe"
+      ]
+    },
+    "jokes": [
+      "Time for some music or a video? Excellent choice!",
+      "Entertainment time! I promise not to sing along.",
+      "Sit back and enjoy. You've earned a little break!",
+      "What's playing today? I hope it's something catchy!",
+      "Finally, some fun. I was getting bored over here."
+    ]
+  },
+  "obsidian": {
+    "name": "Obsidian",
+    "category": "productivity",
+    "platforms": {
+      "linux": [
+        "obsidian"
+      ],
+      "windows": [
+        "obsidian.exe"
+      ]
+    },
+    "jokes": [
+      "Getting things done? Look at us being responsible!",
+      "One task at a time. You've got this!",
+      "Time to get organized. Even I should try that someday.",
+      "Making plans? Leave a little room for a snack break.",
+      "Look at you being productive. Should I take notes?"
+    ]
+  },
+  "notion": {
+    "name": "Notion",
+    "category": "productivity",
+    "platforms": {
+      "linux": [
+        "notion"
+      ],
+      "windows": [
+        "notion.exe"
+      ]
+    },
+    "jokes": [
+      "Getting things done? Look at us being responsible!",
+      "One task at a time. You've got this!",
+      "Time to get organized. Even I should try that someday.",
+      "Making plans? Leave a little room for a snack break.",
+      "Look at you being productive. Should I take notes?"
+    ]
+  },
+  "gimp": {
+    "name": "GIMP",
+    "category": "design",
+    "platforms": {
+      "linux": [
+        "gimp"
+      ],
+      "windows": [
+        "gimp-3.0.exe",
+        "gimp-2.10.exe"
+      ]
+    },
+    "jokes": [
+      "Making something beautiful? I believe in you!",
+      "Time to get creative. There are no bad ideas... almost.",
+      "Let's make something that looks amazing!",
+      "Creative mode activated. Don't forget to save your work!",
+      "Your imagination called. It says let's get started!"
+    ]
+  },
+  "figma": {
+    "name": "Figma",
+    "category": "design",
+    "platforms": {
+      "linux": [
+        "figma"
+      ],
+      "windows": [
+        "figma.exe"
+      ]
+    },
+    "jokes": [
+      "Making something beautiful? I believe in you!",
+      "Time to get creative. There are no bad ideas... almost.",
+      "Let's make something that looks amazing!",
+      "Creative mode activated. Don't forget to save your work!",
+      "Your imagination called. It says let's get started!"
+    ]
+  },
+  "photoshop": {
+    "name": "Adobe Photoshop",
+    "category": "design",
+    "platforms": {
+      "windows": [
+        "photoshop.exe"
+      ]
+    },
+    "jokes": [
+      "Making something beautiful? I believe in you!",
+      "Time to get creative. There are no bad ideas... almost.",
+      "Let's make something that looks amazing!",
+      "Creative mode activated. Don't forget to save your work!",
+      "Your imagination called. It says let's get started!"
+    ]
+  },
+  "illustrator": {
+    "name": "Adobe Illustrator",
+    "category": "design",
+    "platforms": {
+      "windows": [
+        "illustrator.exe"
+      ]
+    },
+    "jokes": [
+      "Making something beautiful? I believe in you!",
+      "Time to get creative. There are no bad ideas... almost.",
+      "Let's make something that looks amazing!",
+      "Creative mode activated. Don't forget to save your work!",
+      "Your imagination called. It says let's get started!"
+    ]
+  },
+  "premiere": {
+    "name": "Adobe Premiere Pro",
+    "category": "design",
+    "platforms": {
+      "windows": [
+        "adobe premiere pro.exe"
+      ]
+    },
+    "jokes": [
+      "Making something beautiful? I believe in you!",
+      "Time to get creative. There are no bad ideas... almost.",
+      "Let's make something that looks amazing!",
+      "Creative mode activated. Don't forget to save your work!",
+      "Your imagination called. It says let's get started!"
+    ]
+  },
+  "canva": {
+    "name": "Canva",
+    "category": "design",
+    "platforms": {
+      "linux": [
+        "canva"
+      ],
+      "windows": [
+        "canva.exe"
+      ]
+    },
+    "jokes": [
+      "Making something beautiful? I believe in you!",
+      "Time to get creative. There are no bad ideas... almost.",
+      "Let's make something that looks amazing!",
+      "Creative mode activated. Don't forget to save your work!",
+      "Your imagination called. It says let's get started!"
+    ]
+  },
+  "word": {
+    "name": "Microsoft Word",
+    "category": "productivity",
+    "platforms": {
+      "windows": [
+        "winword.exe"
+      ]
+    },
+    "jokes": [
+      "Getting things done? Look at us being responsible!",
+      "One task at a time. You've got this!",
+      "Time to get organized. Even I should try that someday.",
+      "Making plans? Leave a little room for a snack break.",
+      "Look at you being productive. Should I take notes?"
+    ]
+  },
+  "excel": {
+    "name": "Microsoft Excel",
+    "category": "productivity",
+    "platforms": {
+      "windows": [
+        "excel.exe"
+      ]
+    },
+    "jokes": [
+      "Getting things done? Look at us being responsible!",
+      "One task at a time. You've got this!",
+      "Time to get organized. Even I should try that someday.",
+      "Making plans? Leave a little room for a snack break.",
+      "Look at you being productive. Should I take notes?"
+    ]
+  },
+  "powerpoint": {
+    "name": "Microsoft PowerPoint",
+    "category": "productivity",
+    "platforms": {
+      "windows": [
+        "powerpnt.exe"
+      ]
+    },
+    "jokes": [
+      "Getting things done? Look at us being responsible!",
+      "One task at a time. You've got this!",
+      "Time to get organized. Even I should try that someday.",
+      "Making plans? Leave a little room for a snack break.",
+      "Look at you being productive. Should I take notes?"
+    ]
+  },
+  "explorer": {
+    "name": "File Explorer",
+    "category": "system",
+    "platforms": {
+      "windows": [
+        "explorer.exe"
+      ]
+    },
+    "jokes": [
+      "Checking things out? I'll stay out of the way. Mostly.",
+      "Taking care of your computer? That's very responsible of you!",
+      "What's happening behind the scenes? I'm curious too.",
+      "Time for a little computer housekeeping!",
+      "Everything running smoothly? I hope so!"
+    ]
+  },
+  "windows_terminal": {
+    "name": "Windows Terminal",
+    "category": "system",
+    "platforms": {
+      "windows": [
+        "windowsterminal.exe",
+        "wt.exe"
+      ]
+    },
+    "jokes": [
+      "Checking things out? I'll stay out of the way. Mostly.",
+      "Taking care of your computer? That's very responsible of you!",
+      "What's happening behind the scenes? I'm curious too.",
+      "Time for a little computer housekeeping!",
+      "Everything running smoothly? I hope so!"
+    ]
+  },
+  "powershell": {
+    "name": "PowerShell",
+    "category": "system",
+    "platforms": {
+      "windows": [
+        "powershell.exe",
+        "pwsh.exe"
+      ]
+    },
+    "jokes": [
+      "Checking things out? I'll stay out of the way. Mostly.",
+      "Taking care of your computer? That's very responsible of you!",
+      "What's happening behind the scenes? I'm curious too.",
+      "Time for a little computer housekeeping!",
+      "Everything running smoothly? I hope so!"
+    ]
+  },
+  "steam": {
+    "name": "Steam",
+    "category": "gaming",
+    "platforms": {
+      "linux": [
+        "steam"
+      ],
+      "windows": [
+        "steam.exe"
+      ]
+    },
+    "jokes": [
+      "Game time! I call dibs on the easiest level.",
+      "Ready to play? Don't forget I exist!",
+      "Time for fun! Try not to blame the keyboard.",
+      "Go get that victory! I'll cheer from right here.",
+      "Gaming again? Save me a seat!"
+    ]
+  },
+  "epic_games": {
+    "name": "Epic Games Launcher",
+    "category": "gaming",
+    "platforms": {
+      "linux": [
+        "heroic",
+        "legendary"
+      ],
+      "windows": [
+        "epicgameslauncher.exe"
+      ]
+    },
+    "jokes": [
+      "Game time! I call dibs on the easiest level.",
+      "Ready to play? Don't forget I exist!",
+      "Time for fun! Try not to blame the keyboard.",
+      "Go get that victory! I'll cheer from right here.",
+      "Gaming again? Save me a seat!"
+    ]
+  },
+  "xbox": {
+    "name": "Xbox",
+    "category": "gaming",
+    "platforms": {
+      "windows": [
+        "xboxapp.exe",
+        "gamingservices.exe"
+      ]
+    },
+    "jokes": [
+      "Game time! I call dibs on the easiest level.",
+      "Ready to play? Don't forget I exist!",
+      "Time for fun! Try not to blame the keyboard.",
+      "Go get that victory! I'll cheer from right here.",
+      "Gaming again? Save me a seat!"
+    ]
+  },
+  "settings": {
+    "name": "Windows Settings",
+    "category": "system",
+    "platforms": {
+      "windows": [
+        "systemsettings.exe"
+      ]
+    },
+    "jokes": [
+      "Checking things out? I'll stay out of the way. Mostly.",
+      "Taking care of your computer? That's very responsible of you!",
+      "What's happening behind the scenes? I'm curious too.",
+      "Time for a little computer housekeeping!",
+      "Everything running smoothly? I hope so!"
+    ]
+  },
+  "paint": {
+    "name": "Microsoft Paint",
+    "category": "design",
+    "platforms": {
+      "windows": [
+        "mspaint.exe"
+      ]
+    },
+    "jokes": [
+      "Making something beautiful? I believe in you!",
+      "Time to get creative. There are no bad ideas... almost.",
+      "Let's make something that looks amazing!",
+      "Creative mode activated. Don't forget to save your work!",
+      "Your imagination called. It says let's get started!"
+    ]
+  },
+  "notepad": {
+    "name": "Notepad",
+    "category": "productivity",
+    "platforms": {
+      "linux": [
+        "mousepad",
+        "gedit"
+      ],
+      "windows": [
+        "notepad.exe"
+      ]
+    },
+    "jokes": [
+      "Getting things done? Look at us being responsible!",
+      "One task at a time. You've got this!",
+      "Time to get organized. Even I should try that someday.",
+      "Making plans? Leave a little room for a snack break.",
+      "Look at you being productive. Should I take notes?"
+    ]
+  },
+  "calculator": {
+    "name": "Calculator",
+    "category": "productivity",
+    "platforms": {
+      "linux": [
+        "gnome-calculator",
+        "kcalc"
+      ],
+      "windows": [
+        "calculator.exe"
+      ]
+    },
+    "jokes": [
+      "Getting things done? Look at us being responsible!",
+      "One task at a time. You've got this!",
+      "Time to get organized. Even I should try that someday.",
+      "Making plans? Leave a little room for a snack break.",
+      "Look at you being productive. Should I take notes?"
+    ]
+  },
+  "task_manager": {
+    "name": "Task Manager",
+    "category": "system",
+    "platforms": {
+      "windows": [
+        "taskmgr.exe"
+      ]
+    },
+    "jokes": [
+      "Checking things out? I'll stay out of the way. Mostly.",
+      "Taking care of your computer? That's very responsible of you!",
+      "What's happening behind the scenes? I'm curious too.",
+      "Time for a little computer housekeeping!",
+      "Everything running smoothly? I hope so!"
+    ]
+  },
+  "onedrive": {
+    "name": "OneDrive",
+    "category": "productivity",
+    "platforms": {
+      "windows": [
+        "onedrive.exe"
+      ]
+    },
+    "jokes": [
+      "Getting things done? Look at us being responsible!",
+      "One task at a time. You've got this!",
+      "Time to get organized. Even I should try that someday.",
+      "Making plans? Leave a little room for a snack break.",
+      "Look at you being productive. Should I take notes?"
+    ]
+  },
+  "outlook": {
+    "name": "Microsoft Outlook",
+    "category": "productivity",
+    "platforms": {
+      "windows": [
+        "outlook.exe"
+      ]
+    },
+    "jokes": [
+      "Getting things done? Look at us being responsible!",
+      "One task at a time. You've got this!",
+      "Time to get organized. Even I should try that someday.",
+      "Making plans? Leave a little room for a snack break.",
+      "Look at you being productive. Should I take notes?"
+    ]
+  },
+  "gnome_terminal": {
+    "name": "GNOME Terminal",
+    "category": "system",
+    "platforms": {
+      "linux": [
+        "gnome-terminal-server",
+        "gnome-terminal"
+      ]
+    },
+    "jokes": [
+      "Checking things out? I'll stay out of the way. Mostly.",
+      "Taking care of your computer? That's very responsible of you!",
+      "What's happening behind the scenes? I'm curious too.",
+      "Time for a little computer housekeeping!",
+      "Everything running smoothly? I hope so!"
+    ]
+  },
+  "konsole": {
+    "name": "Konsole",
+    "category": "system",
+    "platforms": {
+      "linux": [
+        "konsole"
+      ]
+    },
+    "jokes": [
+      "Checking things out? I'll stay out of the way. Mostly.",
+      "Taking care of your computer? That's very responsible of you!",
+      "What's happening behind the scenes? I'm curious too.",
+      "Time for a little computer housekeeping!",
+      "Everything running smoothly? I hope so!"
+    ]
+  },
+  "dolphin": {
+    "name": "KDE Dolphin",
+    "category": "system",
+    "platforms": {
+      "linux": [
+        "dolphin"
+      ]
+    },
+    "jokes": [
+      "Checking things out? I'll stay out of the way. Mostly.",
+      "Taking care of your computer? That's very responsible of you!",
+      "What's happening behind the scenes? I'm curious too.",
+      "Time for a little computer housekeeping!",
+      "Everything running smoothly? I hope so!"
+    ]
+  },
+  "nautilus": {
+    "name": "GNOME Files",
+    "category": "system",
+    "platforms": {
+      "linux": [
+        "nautilus"
+      ]
+    },
+    "jokes": [
+      "Checking things out? I'll stay out of the way. Mostly.",
+      "Taking care of your computer? That's very responsible of you!",
+      "What's happening behind the scenes? I'm curious too.",
+      "Time for a little computer housekeeping!",
+      "Everything running smoothly? I hope so!"
+    ]
+  },
+  "kitty": {
+    "name": "Kitty Terminal",
+    "category": "system",
+    "platforms": {
+      "linux": [
+        "kitty"
+      ]
+    },
+    "jokes": [
+      "Checking things out? I'll stay out of the way. Mostly.",
+      "Taking care of your computer? That's very responsible of you!",
+      "What's happening behind the scenes? I'm curious too.",
+      "Time for a little computer housekeeping!",
+      "Everything running smoothly? I hope so!"
+    ]
+  },
+  "alacritty": {
+    "name": "Alacritty Terminal",
+    "category": "system",
+    "platforms": {
+      "linux": [
+        "alacritty"
+      ]
+    },
+    "jokes": [
+      "Checking things out? I'll stay out of the way. Mostly.",
+      "Taking care of your computer? That's very responsible of you!",
+      "What's happening behind the scenes? I'm curious too.",
+      "Time for a little computer housekeeping!",
+      "Everything running smoothly? I hope so!"
+    ]
+  },
+  "libreoffice": {
+    "name": "LibreOffice",
+    "category": "productivity",
+    "platforms": {
+      "linux": [
+        "soffice",
+        "libreoffice"
+      ],
+      "windows": [
+        "soffice.exe"
+      ]
+    },
+    "jokes": [
+      "Getting things done? Look at us being responsible!",
+      "One task at a time. You've got this!",
+      "Time to get organized. Even I should try that someday.",
+      "Making plans? Leave a little room for a snack break.",
+      "Look at you being productive. Should I take notes?"
+    ]
+  },
+  "default": {
+    "name": "Unknown application",
+    "category": "default",
+    "platforms": {
+      "linux": [],
+      "windows": []
+    },
+    "jokes": [
+      "What's next? I'm ready for an adventure!",
+      "Oh, we're opening something new. Interesting!",
+      "Here we go again! Let's make it a good one.",
+      "I'm right here if you need a tiny cheerleader.",
+      "Whatever you're doing, don't forget to take a break!"
+    ]
+  },
+  "terminal": {
+    "name": "Terminal",
+    "category": "system",
+    "platforms": {
+      "linux": [
+        "xterm",
+        "xfce4-terminal",
+        "wezterm-gui",
+        "foot",
+        "tilix",
+        "terminator",
+        "urxvt"
+      ],
+      "windows": [
+        "windowsterminal.exe",
+        "wt.exe",
+        "powershell.exe",
+        "pwsh.exe",
+        "cmd.exe"
+      ]
+    },
+    "jokes": [
+      "Checking things out? I'll stay out of the way. Mostly.",
+      "Taking care of your computer? That's very responsible of you!",
+      "What's happening behind the scenes? I'm curious too.",
+      "Time for a little computer housekeeping!",
+      "Everything running smoothly? I hope so!"
+    ]
+  },
+  "files": {
+    "name": "File Manager",
+    "category": "system",
+    "platforms": {
+      "linux": [
+        "thunar",
+        "nemo",
+        "pcmanfm",
+        "pcmanfm-qt",
+        "caja"
+      ],
+      "windows": [
+        "explorer.exe"
+      ]
+    },
+    "jokes": [
+      "Checking things out? I'll stay out of the way. Mostly.",
+      "Taking care of your computer? That's very responsible of you!",
+      "What's happening behind the scenes? I'm curious too.",
+      "Time for a little computer housekeeping!",
+      "Everything running smoothly? I hope so!"
+    ]
+  }
+}

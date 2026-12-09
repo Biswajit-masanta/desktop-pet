@@ -1,0 +1,21 @@
+{
+  "name": "Tiny Cat",
+  "max_size": 200,
+  "alpha_threshold": 8,
+
+  "animations": {
+    "idle":    { "folder": "01_Idle",            "fps": 8,  "loop": true  },
+    "run":     { "folder": "02_Run",             "fps": 12, "loop": true  },
+    "jump_up": { "folder": "03_Jump/01_Up",      "fps": 10, "loop": false },
+    "fall":    { "folder": "03_Jump/02_Fall",    "fps": 10, "loop": false },
+    "hurt":    { "folder": "04_Hurt",            "fps": 10, "loop": false },
+    "dead":    { "folder": "05_Dead",            "fps": 8,  "loop": false }
+  },
+
+  "states": {
+    "idle":      ["idle"],
+    "wandering": ["run", "idle"],
+    "falling":   ["fall", "idle"],
+    "dragging":  ["grabbed", "idle:still"]
+  }
+}
