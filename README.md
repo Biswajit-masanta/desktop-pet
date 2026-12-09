@@ -75,3 +75,4 @@ Optional keys added by Character Studio:
 3. Click **Choose Animations…** and say what each one shows (at least Idle)
    and which way walk/run looks. Nothing is guessed from the image.
 4. **Apply Character**. If anything fails, your current pet is kept.
+A lightweight, funny animated desktop pet for Windows and Linux
