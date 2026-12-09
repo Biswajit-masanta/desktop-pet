@@ -1,4 +1,5 @@
-name: Build Petz for Windows
+
+name: Build Petz for Windows and Linux
 
 on:
   workflow_dispatch:
@@ -7,31 +8,80 @@ on:
       - main
 
 jobs:
-  build:
+  windows:
+    name: Build Windows
     runs-on: windows-latest
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
           pip install pyinstaller
-
-      - name: Build Petz
+      - name: Build Windows executable
         run: |
           pyinstaller --noconfirm --clean --windowed --name Petz --add-data "characters;characters" --add-data "reactions;reactions" --add-data "ui;ui" main.py
-
-      - name: Upload Windows build
-        uses: actions/upload-artifact@v4
+      - name: Package Windows ZIP
+        shell: pwsh
+        run: Compress-Archive -Path dist/Petz -DestinationPath Petz-Windows.zip
+      - uses: actions/upload-artifact@v4
         with:
           name: Petz-Windows
-          path: dist/Petz/
-          if-no-files-found: error
+          path: Petz-Windows.zip
+
+  linux:
+    name: Build Linux AppImage
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install pyinstaller
+      - name: Build Linux executable
+        run: |
+          pyinstaller --noconfirm --clean --name DesktopPet --add-data "characters:characters" --add-data "reactions:reactions" --add-data "ui:ui" main.py
+      - name: Prepare AppDir
+        run: |
+          mkdir -p DesktopPet.AppDir/usr/bin
+          cp -a dist/DesktopPet/. DesktopPet.AppDir/usr/bin/
+          cp desktop-pet.png DesktopPet.AppDir/desktop-pet.png
+          cp desktop-pet.png DesktopPet.AppDir/.DirIcon
+          cat > DesktopPet.AppDir/AppRun <<'EOF'
+          #!/bin/bash
+          HERE="$(dirname "$(readlink -f "$0")")"
+          cd "$HERE/usr/bin"
+          exec ./DesktopPet "$@"
+          EOF
+          chmod +x DesktopPet.AppDir/AppRun
+          cat > DesktopPet.AppDir/DesktopPet.desktop <<'EOF'
+          [Desktop Entry]
+          Name=Petz
+          Comment=Your little desktop companion
+          Exec=AppRun
+          Icon=desktop-pet
+          Terminal=false
+          Type=Application
+          Categories=Utility;
+          EOF
+      - name: Install AppImage tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libfuse2 squashfs-tools
+          wget -O appimagetool.AppImage https://github.com/AppImage/AppImageKit/releases/download/continuous/appimagetool-x86_64.AppImage
+          chmod +x appimagetool.AppImage
+      - name: Create AppImage
+        run: |
+          ARCH=x86_64 APPIMAGE_EXTRACT_AND_RUN=1 ./appimagetool.AppImage DesktopPet.AppDir Petz-x86_64.AppImage
+          chmod +x Petz-x86_64.AppImage
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Petz-Linux
+          path: Petz-x86_64.AppImage
