@@ -1409,7 +1409,7 @@ class CharacterStudioDialog(QDialog):
         self._selected_entry = None
         self._pages[True].populate([e for e in self._entries if e.built_in],
                                    self._active_character)
-        self._pages[False].populate(self._entries, self._active_character)
+        self._pages[False].populate([e for e in self._entries if not e.built_in], self._active_character)
         self._on_tab_changed(self.tabs.currentIndex())
         if keep_path is not None:
             current = self.tabs.currentWidget()
